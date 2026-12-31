@@ -198,7 +198,7 @@
     <header class="top-bar">
       <span class="app-badge">am.sba.multitool</span>
       <h1>Privacy Policy &amp; Terms of Use — Multitools</h1>
-      <p class="updated">Effective date: December 30, 2026</p>
+      <p class="updated">Effective date: December 31, 2026</p>
       <nav class="doc-nav" aria-label="Document sections">
         <a href="#privacy-policy">Privacy Policy</a>
         <a href="#terms-of-use">Terms of Use</a>
@@ -208,7 +208,7 @@
     <article id="privacy-policy">
       <h2 class="doc-section-title" style="border-bottom: none; margin-top: 0; padding-bottom: 0;">Privacy Policy</h2>
       <div class="summary-box">
-        <strong>Summary:</strong> Multitools is designed to work primarily offline on your device. We do not require user accounts and we do not collect, store, or sell your personal data on our own servers. Camera, location, media files, and device sensors are processed locally on your device. The app uses <strong>Google AdMob</strong> to display advertisements and optionally downloads open-source OCR language packs from GitHub only when you request them.
+        <strong>Summary:</strong> Multitools is designed to work primarily offline on your device. We do not require user accounts and we do not collect, store, or sell your personal data on our own servers. Camera, location, media files, device sensors, and system diagnostics are processed locally on your device. The app uses <strong>Google AdMob</strong> to display advertisements and optionally downloads open-source OCR language packs from GitHub only when you request them.
       </div>
 
       <h2>1. Introduction</h2>
@@ -221,7 +221,7 @@
 
       <h2>2. Information We Do Not Collect</h2>
       <p>
-        We do not operate backend servers for the App and do not collect personally identifiable information such as your name, email address, phone number, contacts, or account credentials. All core utilities (Ruler, Spirit Level, Stopwatch &amp; Timer, Unit Converter, Calculator, QR Generator &amp; Scanner, Altimeter, Location Share, Photo Editor, Video Editor, Batch Compress, Metal Detector, Protractor, Sun &amp; Moon Tracker, OCR Text Scanner, and Compass) process your inputs locally on your device.
+        We do not operate backend servers for the App and do not collect personally identifiable information such as your name, email address, phone number, contacts, or account credentials. All core utilities (Ruler, Spirit Level, Stopwatch &amp; Timer, Unit Converter, Calculator, QR Generator &amp; Scanner, Altimeter, Location Share, Photo Editor, Video Editor, Batch Compress, Metal Detector, Protractor, Sun &amp; Moon Tracker, OCR Text Scanner, Compass, and System Info) process your inputs and device metrics locally on your device.
       </p>
 
       <h2>3. Permissions and On-Device Data Processing</h2>
@@ -237,7 +237,10 @@
           <strong>Photos and Videos (System Photo Picker / MediaStore):</strong> Accessed only when you explicitly select photos or videos for the <em>Photo Editor</em>, <em>Video Editor</em>, <em>Batch Compress</em>, <em>QR Scanner</em>, or <em>OCR Text Scanner</em>, or when you save exported media/QR codes to your device gallery. All editing, compression, and text/barcode recognition occur locally on your device.
         </li>
         <li>
-          <strong>Device Sensors &amp; Vibration (<code>VIBRATE</code>):</strong> Accelerometer, gyroscope, magnetometer, and barometer readings are used locally for the <em>Spirit Level</em>, <em>Compass</em>, <em>Metal Detector</em>, <em>Protractor</em>, and <em>Altimeter</em>, and vibration is used for haptic alerts. Sensor data never leaves your device.
+          <strong>Device Sensors &amp; Vibration (<code>VIBRATE</code>):</strong> Accelerometer, gyroscope, magnetometer, and barometer readings are used locally for the <em>Spirit Level</em>, <em>Compass</em>, <em>Metal Detector</em>, <em>Protractor</em>, and <em>Altimeter</em> (and hardware sensor specifications are listed in <em>System Info</em>), and vibration is used for haptic alerts. Sensor data never leaves your device.
+        </li>
+        <li>
+          <strong>Network State &amp; Device Diagnostics (<code>ACCESS_NETWORK_STATE</code>):</strong> Used locally by <em>System Info</em> (and network connectivity checks) to inspect active connection transport status (such as Wi-Fi, cellular, or VPN) alongside on-device hardware, battery, CPU/GPU, memory, storage, display, camera, and Android OS specifications. All system diagnostics remain strictly on your device and are never transmitted to our servers; diagnostic text is only copied or shared if you explicitly choose to copy or export a report.
         </li>
         <li>
           <strong>Internet Access (<code>INTERNET</code>):</strong> Used solely to load banner advertisements via Google AdMob and to download optional offline OCR language packs when you explicitly request them.
@@ -300,7 +303,7 @@
 
       <h2>7. Security</h2>
       <p>
-        Because your photos, videos, sensor readings, and scan results are processed locally on your device, they remain protected by your device's operating system security. Network communications for advertising and optional OCR language pack downloads use encrypted HTTPS connections.
+        Because your photos, videos, sensor readings, system diagnostics, and scan results are processed locally on your device, they remain protected by your device's operating system security. Network communications for advertising and optional OCR language pack downloads use encrypted HTTPS connections.
       </p>
 
       <h2>8. Changes to This Privacy Policy</h2>
@@ -324,7 +327,7 @@
       <h2 class="doc-section-title" style="border-bottom: none; margin-top: 0; padding-bottom: 0;">Terms of Use</h2>
 
       <div class="summary-box">
-        <strong>Summary:</strong> Multitools is provided free of charge for everyday utility and informational purposes. Sensor-based measurements (ruler, level, compass, altimeter, protractor, metal detector, sun/moon tracker) depend on your device hardware and are not certified for safety-critical or professional use.
+        <strong>Summary:</strong> Multitools is provided free of charge for everyday utility and informational purposes. Sensor-based measurements and hardware diagnostics (ruler, level, compass, altimeter, protractor, metal detector, sun/moon tracker, system info) depend on your device hardware and OS reporting and are not certified for safety-critical or professional use.
       </div>
 
       <h2>1. Acceptance of Terms</h2>
@@ -343,12 +346,12 @@
         <li>Use the App in any manner that violates applicable laws or infringes the rights of others.</li>
       </ul>
 
-      <h2>3. Measurement, Sensor, and Navigation Disclaimer</h2>
+      <h2>3. Measurement, Sensor, Diagnostic, and Navigation Disclaimer</h2>
       <p>
-        Many features in the App — including the <em>Ruler</em>, <em>Spirit Level</em>, <em>Protractor</em>, <em>Compass</em>, <em>Altimeter</em>, <em>Metal Detector</em>, <em>Sun &amp; Moon Tracker</em>, <em>Location Share</em>, <em>Unit Converter</em>, and <em>Calculator</em> — rely on your device's built-in sensors (accelerometer, gyroscope, magnetometer, barometer, GPS), screen dimensions, and user calibration.
+        Many features in the App — including the <em>Ruler</em>, <em>Spirit Level</em>, <em>Protractor</em>, <em>Compass</em>, <em>Altimeter</em>, <em>Metal Detector</em>, <em>Sun &amp; Moon Tracker</em>, <em>Location Share</em>, <em>Unit Converter</em>, <em>Calculator</em>, and <em>System Info</em> — rely on your device's built-in sensors (accelerometer, gyroscope, magnetometer, barometer, GPS), operating system APIs, screen dimensions, and user calibration.
       </p>
       <ul>
-        <li><strong>Informational Use Only:</strong> All readings, calculations, and measurements are approximate and provided solely for everyday reference and informational purposes.</li>
+        <li><strong>Informational Use Only:</strong> All readings, hardware/battery/thermal diagnostics, calculations, and measurements are approximate and provided solely for everyday reference and informational purposes.</li>
         <li><strong>Not for Safety-Critical or Professional Use:</strong> Do not rely on the App for aviation, marine, wilderness or emergency navigation, structural engineering, construction tolerances, medical decisions, legal measurements, or any situation where inaccurate data could lead to injury, property damage, or financial loss.</li>
         <li><strong>Hardware Limitations:</strong> The <em>Metal Detector</em> measures magnetic field strength via your device's magnetometer and cannot reliably detect non-ferromagnetic metals (such as gold, silver, or copper), live electrical wiring, or hidden hazards.</li>
       </ul>
@@ -380,7 +383,7 @@
 
       <h2>8. Limitation of Liability</h2>
       <p>
-        To the maximum extent permitted by applicable law, <strong>Mindstry</strong> shall not be liable for any direct, indirect, incidental, special, consequential, or punitive damages, or any loss of data, profits, or property arising out of or related to your use of or inability to use the App, including reliance on any measurement, sensor output, OCR result, or scanned link.
+        To the maximum extent permitted by applicable law, <strong>Mindstry</strong> shall not be liable for any direct, indirect, incidental, special, consequential, or punitive damages, or any loss of data, profits, or property arising out of or related to your use of or inability to use the App, including reliance on any measurement, sensor output, system diagnostic report, OCR result, or scanned link.
       </p>
 
       <h2>9. Changes and Termination</h2>
